@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Research and publications by Ziran Liu in probability, differential geometry, operations research, mathematics for AI, and AI for mathematics.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
