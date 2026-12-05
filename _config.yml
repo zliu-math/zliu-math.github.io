@@ -279,14 +279,13 @@ defaults:
       path: _pages/research.md
     values:
       description: >-
-        Research and publications by Ziran Liu in probability, differential
-        geometry, operations research, mathematics for AI, and AI for mathematics.
+      
   - scope:
       path: _pages/publications.md
     values:
       description: >-
         Publications and preprints by Ziran Liu, with abstracts and links
-        to papers on probability, geometry, operations research, and AI.
+        to papers.
 
 sass:
   style: compressed
