@@ -15,13 +15,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 3175 >>
+<< /Length 3160 >>
 stream
 BT /F2 25 Tf 1 0 0 1 54 744.00 Tm (Ziran Liu) Tj ET
 BT /F1 12 Tf 1 0 0 1 54 715.00 Tm (Curriculum Vitae | December 22, 2026) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54 699.00 Tm (zliu@simis.cn  |  zliu-math.github.io) Tj ET
 BT /F2 13 Tf 1 0 0 1 54 676.50 Tm (Academic Appointments) Tj ET
-BT /F2 10.5 Tf 1 0 0 1 54 655.50 Tm (Associate Professor \(effective January 2027\)) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 54 655.50 Tm (Associate Professor \(tenured\)) Tj ET
 BT /F1 10.2 Tf 1 0 0 1 54 641.00 Tm (Shanghai Institute for Mathematics and Interdisciplinary Sciences \(SIMIS\) | January) Tj ET
 BT /F1 10.2 Tf 1 0 0 1 54 626.80 Tm (2027 \(effective\)) Tj ET
 BT /F2 10.5 Tf 1 0 0 1 54 607.60 Tm (Joint Postdoctoral Researcher) Tj ET
@@ -145,7 +145,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 3841 >>
+<< /Length 3242 >>
 stream
 BT /F2 13 Tf 1 0 0 1 54 736.00 Tm (Selected Presentations and Academic Service) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54 715.00 Tm (January 2027 \(scheduled\) | ICCM Annual Meeting, Shanghai - Co-organizer, AI and) Tj ET
@@ -177,12 +177,6 @@ BT /F1 10.5 Tf 1 0 0 1 54 253.50 Tm (NYU Stern Doctoral Fellowship, New York Uni
 BT /F1 10.5 Tf 1 0 0 1 54 234.00 Tm (Outstanding Student Prize, Nankai University \(2009-2010\).) Tj ET
 BT /F2 13 Tf 1 0 0 1 54 206.50 Tm (Languages and Technical Skills) Tj ET
 BT /F1 10.5 Tf 1 0 0 1 54 185.50 Tm (Chinese and English. MATLAB, C++, Python, Lean, Isabelle, Coq.) Tj ET
-BT /F2 13 Tf 1 0 0 1 54 163.00 Tm (References) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 142.00 Tm (Paul Bourgade - Professor of Mathematics, NYU Courant. Email:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 127.50 Tm (bourgade@cims.nyu.edu) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 108.00 Tm (Chung Pang Mok - Professor of Mathematics, Shanghai Institute for Mathematics and) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 93.50 Tm (Interdisciplinary Sciences \(SIMIS\), and Fudan University. Email: cpmok@simis.cn) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 74.00 Tm (Michel Mandjes - Professor of Probability and Operations Research, Universiteit) Tj ET
 0.65 G 54 45 m 558 45 l S
 BT /F1 9 Tf 1 0 0 1 54 30 Tm (Ziran Liu | Curriculum Vitae) Tj ET
 BT /F1 9 Tf 1 0 0 1 540 30 Tm (4) Tj ET
@@ -192,15 +186,41 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 844 >>
+<< /Length 2731 >>
 stream
-BT /F1 10.5 Tf 1 0 0 1 54 744.00 Tm (Leiden. Email: m.r.h.mandjes@math.leidenuniv.nl) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 724.50 Tm (Joshua Reed - Associate Professor and Deputy Chair, NYU Stern. Email:) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 710.00 Tm (jreed@stern.nyu.edu) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 690.50 Tm (Wenqiang Xiao - Professor of Technology, Operations, and Statistics, NYU Stern.) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 676.00 Tm (Email: wx2@stern.nyu.edu) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 656.50 Tm (Yifeng Yu - Professor of Mathematics and Vice Chair Undergraduate Affairs, School) Tj ET
-BT /F1 10.5 Tf 1 0 0 1 54 642.00 Tm (of Physical Sciences, University of California, Irvine. Email: yifengy@uci.edu) Tj ET
+BT /F2 15 Tf 1 0 0 1 54 744.00 Tm (References) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 713.00 Tm (Paul Bourgade) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 698.00 Tm (Professor of Mathematics, NYU Courant.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 683.50 Tm (bourgade@cims.nyu.edu) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 659.00 Tm (Yang-Hui He) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 644.00 Tm (Fellow, London Institute for Mathematical Sciences \(LIMS\), Royal Institution of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 629.50 Tm (Great Britain; Tutor and Lecturer in Mathematics, Merton College, University of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 615.00 Tm (Oxford.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 600.50 Tm (yh@lims.ac.uk) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 576.00 Tm (Chung Pang Mok) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 561.00 Tm (Professor of Mathematics, Shanghai Institute for Mathematics and Interdisciplinary) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 546.50 Tm (Sciences \(SIMIS\), and Fudan University.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 532.00 Tm (cpmok@simis.cn) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 507.50 Tm (Michel Mandjes) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 492.50 Tm (Professor of Probability and Operations Research, Universiteit Leiden.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 478.00 Tm (m.r.h.mandjes@math.leidenuniv.nl) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 453.50 Tm (Joshua Reed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 438.50 Tm (Associate Professor and Deputy Chair, NYU Stern.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 424.00 Tm (jreed@stern.nyu.edu) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 399.50 Tm (Zaijiu Shang) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 384.50 Tm (Executive Director and Professor of Mathematics, Shanghai Institute for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 370.00 Tm (Mathematics and Interdisciplinary Sciences \(SIMIS\), and Fudan University.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 355.50 Tm (zaijiu@simis.cn) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 331.00 Tm (Hung Vinh Tran) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 316.00 Tm (Professor, Department of Mathematics, University of Wisconsin-Madison.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 301.50 Tm (hung@math.wisc.edu) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 277.00 Tm (Wenqiang Xiao) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 262.00 Tm (Professor of Technology, Operations, and Statistics, NYU Stern.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 247.50 Tm (wx2@stern.nyu.edu) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 223.00 Tm (Yifeng Yu) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 208.00 Tm (Professor of Mathematics and Vice Chair Undergraduate Affairs, School of Physical) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 193.50 Tm (Sciences, University of California, Irvine.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 54 179.00 Tm (yifengy@uci.edu) Tj ET
 0.65 G 54 45 m 558 45 l S
 BT /F1 9 Tf 1 0 0 1 54 30 Tm (Ziran Liu | Curriculum Vitae) Tj ET
 BT /F1 9 Tf 1 0 0 1 540 30 Tm (5) Tj ET
@@ -215,16 +235,16 @@ xref
 0000000213 00000 n 
 0000000284 00000 n 
 0000000420 00000 n 
-0000003646 00000 n 
-0000003782 00000 n 
-0000007938 00000 n 
-0000008075 00000 n 
-0000010623 00000 n 
-0000010761 00000 n 
-0000014654 00000 n 
-0000014792 00000 n 
+0000003631 00000 n 
+0000003767 00000 n 
+0000007923 00000 n 
+0000008060 00000 n 
+0000010608 00000 n 
+0000010746 00000 n 
+0000014040 00000 n 
+0000014178 00000 n 
 trailer
 << /Size 15 /Root 1 0 R >>
 startxref
-15687
+16961
 %%EOF
