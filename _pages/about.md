@@ -7,7 +7,7 @@ description: >-
   differential geometry, operations research, mathematics for AI,
   and AI for mathematics.
 subtitle: >-
-  Associate Professor | Mathematics &times; AI |
+  Associate Professor (effective January 2027) | Mathematics &times; AI |
   <a href="https://www.simis.cn/">SIMIS</a> &amp;
   <a href="https://www.fudan.edu.cn/en/">Fudan University</a>
 
@@ -54,18 +54,21 @@ I use probabilistic and geometric ideas to study learning dynamics and develop m
 
 #### Research interests
 
- **Probability and stochastic analysis:** reflected diffusions, rough paths, stochastic networks, and probabilistic structures in representation theory; and their applications in PDE (eg. Hamilton-Jacobi Equations) and AI.
+ **Probability and stochastic analysis:** reflected diffusions, rough paths, stochastic networks, and probabilistic structures in representation theory; and their applications in PDEs (e.g., Hamilton–Jacobi equations) and AI.
  
- **Differential geometry:** curvature, geometric invariants,Dirac operators, and optimal transport, and their applications to AI.
+ **Differential geometry:** curvature, homotopy spheres, geometric invariants, Dirac operators, and optimal transport, and their applications to AI.
  
  **Mathematics and AI:** mathematical foundations of AI: learning dynamics, generative and reflected diffusion models, geometric deep learning; and AI for mathematical research.
 
 
 #### Background
 
-I am an Associate Professor affiliated with the
-[Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)](https://www.simis.cn/). Before this, I was a postdoctoral researcher at the
-[Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)](https://www.simis.cn/) and the [Research Institute of Intelligent Complex Systems, Fudan University](https://iics.fudan.edu.cn/_s599/ywb/main.psp), also took a lecturer position at [University of California, Berkeley](https://statistics.berkeley.edu/).
+I am a joint postdoctoral researcher at the
+[Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)](https://www.simis.cn/) and the
+[Research Institute of Intelligent Complex Systems, Fudan University](https://iics.fudan.edu.cn/_s599/ywb/main.psp).
+My appointment as Associate Professor at SIMIS is effective January 2027.
+In 2024, I received a Summer Sessions lectureship offer from the
+[University of California, Berkeley](https://statistics.berkeley.edu/), which I did not take up.
 
 
 I received my Ph.D. in Operations Research from
@@ -99,6 +102,8 @@ Keywords of my recent papers: stochastic analysis, reflected diffusions, geometr
 
 ### Events
 
- **[AI for Mathematics @SIMIS](/workshop/)**: I am organizing a SIMIS Colloquium and a workshop focusing on AI for pure mathematics, scheduled for **April 6-7, 2026**， at the Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS).
+**ICCM Annual Meeting, Shanghai — AI and Mathematics:** Co-organizing the program scheduled for January 2027.
 
+**[AI for Mathematics @SIMIS](/workshop/):** Organized the SIMIS Colloquium and Workshop on April 6–7, 2026.
 
+For publications and preprints, see [Research](/research/) and [CV](/cv/).

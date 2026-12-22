@@ -78,11 +78,11 @@ nav_order: 5
 <div class="teaching-entry">
   <div class="row">
     <div class="col-sm-2 abbr">
-      <span class="badge rounded shadow-none">Lecturer</span>
+      <span class="badge rounded shadow-none">Lectureship offer</span>
     </div>
     <div class="col-sm-10">
       <div class="course-title"> STAT 134, Concepts of Probability. </div>
-      <div class="course-meta">Summer 2024 • Undergraduate Core Course</div>
+      <div class="course-meta">Summer 2024 • Appointment not taken up; prepared course notes</div>
       <div class="course-desc">
         
 An introduction to probability, emphasizing concepts and applications. Conditional expectation, independence, laws of large numbers. Discrete and continuous random variables. Central limit theorem. Selected topics such as the Poisson process, Markov chains, characteristic functions.
