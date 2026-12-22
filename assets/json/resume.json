@@ -234,6 +234,20 @@
   ],
   "publications": [
     {
+      "name": "CORAM: Coherent Orthogonal Rotation for Model Merging",
+      "publisher": "AAAI 2027 (Main Technical Track; accepted)",
+      "releaseDate": "2027",
+      "url": "https://arxiv.org/abs/2608.17366",
+      "summary": "Xinyi Sui, Ziran Liu, Nam Ling, Wei Wang, Wei Jiang"
+    },
+    {
+      "name": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
+      "publisher": "ICCM Notices (invited submission), 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2611.26906",
+      "summary": "Wei Jiang, Ziran Liu, Wei Wang"
+    },
+    {
       "name": "Strongly Positively Curved Homotopy Spheres from Quaternionic Gluing",
       "publisher": "Preprint, 2026",
       "releaseDate": "2026",
