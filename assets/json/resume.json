@@ -16,7 +16,7 @@
   "work": [
     {
       "name": "Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)",
-      "position": "Associate Professor (effective January 2027)",
+      "position": "Associate Professor (tenured)",
       "url": "https://www.simis.cn/",
       "startDate": "2027-01-01",
       "endDate": "",
@@ -192,6 +192,11 @@
       "reference": "Professor of Mathematics, <br>NYU Courant. <br>Email: bourgade@cims.nyu.edu"
     },
     {
+      "name": "Yang-Hui He",
+      "reference": "Fellow, London Institute for Mathematical Sciences (LIMS), Royal Institution of Great Britain; Tutor and Lecturer in Mathematics, Merton College, University of Oxford. <br>Email: yh@lims.ac.uk",
+      "icon": "fa-solid fa-user-tie"
+    },
+    {
       "name": "Chung Pang Mok",
       "icon": "fa-solid fa-user-tie",
       "reference": "Professor of Mathematics, <br>Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), and Fudan University. <br>Email: cpmok@simis.cn"
@@ -205,6 +210,16 @@
       "name": "Joshua Reed",
       "icon": "fa-solid fa-user-tie",
       "reference": "Associate Professor and Deputy Chair, <br>NYU Stern. <br>Email: jreed@stern.nyu.edu"
+    },
+    {
+      "name": "Zaijiu Shang",
+      "reference": "Executive Director and Professor of Mathematics, Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), and Fudan University. <br>Email: zaijiu@simis.cn",
+      "icon": "fa-solid fa-user-tie"
+    },
+    {
+      "name": "Hung Vinh Tran",
+      "reference": "Professor, Department of Mathematics, University of Wisconsin–Madison. <br>Email: hung@math.wisc.edu",
+      "icon": "fa-solid fa-user-tie"
     },
     {
       "name": "Wenqiang Xiao",

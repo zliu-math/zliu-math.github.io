@@ -56,7 +56,7 @@ nav_order: 5
   <h2 id="cv-academic-appointments">Academic Appointments</h2>
   <div class="cv-timeline">
     <div class="cv-timeline-item">
-      <div class="cv-entry"><h3>Associate Professor</h3><div class="cv-institution">Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)</div></div>
+      <div class="cv-entry"><h3>Associate Professor (tenured)</h3><div class="cv-institution">Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)</div></div>
       <div class="cv-date">Jan. 2027 (effective)</div>
     </div>
     <div class="cv-timeline-item">
@@ -185,12 +185,15 @@ nav_order: 5
 <section class="academic-cv-section" aria-labelledby="cv-references">
   <h2 id="cv-references">References</h2>
   <div class="cv-references">
-<div class="cv-ref"><h3>Paul Bourgade</h3><div>Professor of Mathematics, NYU Courant.</div><a href="mailto:bourgade@cims.nyu.edu">bourgade@cims.nyu.edu</a></div>
-<div class="cv-ref"><h3>Chung Pang Mok</h3><div>Professor of Mathematics, Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), and Fudan University.</div><a href="mailto:cpmok@simis.cn">cpmok@simis.cn</a></div>
-<div class="cv-ref"><h3>Michel Mandjes</h3><div>Professor of Probability and Operations Research, Universiteit Leiden.</div><a href="mailto:m.r.h.mandjes@math.leidenuniv.nl">m.r.h.mandjes@math.leidenuniv.nl</a></div>
-<div class="cv-ref"><h3>Joshua Reed</h3><div>Associate Professor and Deputy Chair, NYU Stern.</div><a href="mailto:jreed@stern.nyu.edu">jreed@stern.nyu.edu</a></div>
-<div class="cv-ref"><h3>Wenqiang Xiao</h3><div>Professor of Technology, Operations, and Statistics, NYU Stern.</div><a href="mailto:wx2@stern.nyu.edu">wx2@stern.nyu.edu</a></div>
-<div class="cv-ref"><h3>Yifeng Yu</h3><div>Professor of Mathematics and Vice Chair Undergraduate Affairs, School of Physical Sciences, University of California, Irvine.</div><a href="mailto:yifengy@uci.edu">yifengy@uci.edu</a></div>
+    <div class="cv-ref"><h3>Paul Bourgade</h3><div>Professor of Mathematics, NYU Courant.</div><a href="mailto:bourgade@cims.nyu.edu">bourgade@cims.nyu.edu</a></div>
+    <div class="cv-ref"><h3>Yang-Hui He</h3><div>Fellow, London Institute for Mathematical Sciences (LIMS), Royal Institution of Great Britain; Tutor and Lecturer in Mathematics, Merton College, University of Oxford.</div><a href="mailto:yh@lims.ac.uk">yh@lims.ac.uk</a></div>
+    <div class="cv-ref"><h3>Chung Pang Mok</h3><div>Professor of Mathematics, Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), and Fudan University.</div><a href="mailto:cpmok@simis.cn">cpmok@simis.cn</a></div>
+    <div class="cv-ref"><h3>Michel Mandjes</h3><div>Professor of Probability and Operations Research, Universiteit Leiden.</div><a href="mailto:m.r.h.mandjes@math.leidenuniv.nl">m.r.h.mandjes@math.leidenuniv.nl</a></div>
+    <div class="cv-ref"><h3>Joshua Reed</h3><div>Associate Professor and Deputy Chair, NYU Stern.</div><a href="mailto:jreed@stern.nyu.edu">jreed@stern.nyu.edu</a></div>
+    <div class="cv-ref"><h3>Zaijiu Shang</h3><div>Executive Director and Professor of Mathematics, Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), and Fudan University.</div><a href="mailto:zaijiu@simis.cn">zaijiu@simis.cn</a></div>
+    <div class="cv-ref"><h3>Hung Vinh Tran</h3><div>Professor, Department of Mathematics, University of Wisconsin–Madison.</div><a href="mailto:hung@math.wisc.edu">hung@math.wisc.edu</a></div>
+    <div class="cv-ref"><h3>Wenqiang Xiao</h3><div>Professor of Technology, Operations, and Statistics, NYU Stern.</div><a href="mailto:wx2@stern.nyu.edu">wx2@stern.nyu.edu</a></div>
+    <div class="cv-ref"><h3>Yifeng Yu</h3><div>Professor of Mathematics and Vice Chair Undergraduate Affairs, School of Physical Sciences, University of California, Irvine.</div><a href="mailto:yifengy@uci.edu">yifengy@uci.edu</a></div>
   </div>
 </section>
 </article>

@@ -7,7 +7,7 @@ description: >-
   differential geometry, operations research, mathematics for AI,
   and AI for mathematics.
 subtitle: >-
-  Associate Professor (effective January 2027) | Mathematics &times; AI |
+  Associate Professor (tenured, effective January 2027) | Mathematics &times; AI |
   <a href="https://www.simis.cn/">SIMIS</a> &amp;
   <a href="https://www.fudan.edu.cn/en/">Fudan University</a>
 
@@ -66,7 +66,7 @@ I use probabilistic and geometric ideas to study learning dynamics and develop m
 I am a joint postdoctoral researcher at the
 [Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)](https://www.simis.cn/) and the
 [Research Institute of Intelligent Complex Systems, Fudan University](https://iics.fudan.edu.cn/_s599/ywb/main.psp).
-My appointment as Associate Professor at SIMIS is effective January 2027.
+My appointment as Associate Professor (tenured) at SIMIS is effective January 2027.
 In 2024, I received a Summer Sessions lectureship offer from the
 [University of California, Berkeley](https://statistics.berkeley.edu/), which I did not take up.
 
