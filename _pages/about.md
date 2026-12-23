@@ -63,7 +63,7 @@ I use probabilistic and geometric ideas to study learning dynamics and develop m
 
 #### Background
 
-I am a joint postdoctoral researcher at the
+I am a postdoctoral researcher at the
 [Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)](https://www.simis.cn/) and the
 [Research Institute of Intelligent Complex Systems, Fudan University](https://iics.fudan.edu.cn/_s599/ywb/main.psp).
 My appointment as Associate Professor (tenured) at SIMIS is effective January 2027.

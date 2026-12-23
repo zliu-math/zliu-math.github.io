@@ -60,7 +60,7 @@ nav_order: 5
       <div class="cv-date">Jan. 2027 (effective)</div>
     </div>
     <div class="cv-timeline-item">
-      <div class="cv-entry"><h3>Joint Postdoctoral Researcher</h3><div class="cv-institution">SIMIS and Research Institute of Intelligent Complex Systems, Fudan University</div></div>
+      <div class="cv-entry"><h3>Postdoctoral Researcher</h3><div class="cv-institution">SIMIS and Research Institute of Intelligent Complex Systems, Fudan University</div></div>
       <div class="cv-date">Dec. 2024 – present</div>
     </div>
     <div class="cv-timeline-item">
