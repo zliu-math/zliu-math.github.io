@@ -102,7 +102,7 @@ Keywords of my recent papers: stochastic analysis, reflected diffusions, geometr
 
 ### Events
 
-**ICCM Annual Meeting, Shanghai — AI and Mathematics:** Co-organizing the program scheduled for January 2027.
+**[ICCM 2026](https://iccm.simis.cn/iccm2026/site/):** Co-organizing the AI and Mathematics program scheduled for January 2027.
 
 **[AI for Mathematics @SIMIS](/workshop/):** Organized the SIMIS Colloquium and Workshop on April 6–7, 2026.
 
