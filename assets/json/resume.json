@@ -234,6 +234,13 @@
   ],
   "publications": [
     {
+      "name": "Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics",
+      "publisher": "Preprint, 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2612.41102",
+      "summary": "Kefeng Liu, Ziran Liu, Shing-Tung Yau"
+    },
+    {
       "name": "CORAM: Coherent Orthogonal Rotation for Model Merging",
       "publisher": "AAAI 2027 (Main Technical Track; accepted)",
       "releaseDate": "2027",

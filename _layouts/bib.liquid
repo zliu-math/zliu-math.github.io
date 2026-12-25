@@ -103,9 +103,9 @@
       {% if doi_id != blank %}<a href="https://doi.org/{{ doi_id }}" class="btn btn-sm z-depth-0">DOI</a>{% endif %}
       {% if entry.bibtex_show %}<a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>{% endif %}
       {% if pdf_path != blank %}
-        <a href="{% if pdf_path contains '://' %}{{ pdf_path | escape }}{% else %}{{ pdf_path | prepend: '/assets/pdf/' | relative_url | uri_escape }}{% endif %}" class="btn btn-sm z-depth-0">PDF</a>
-      {% elsif arxiv_id != blank %}
-        <a href="https://arxiv.org/pdf/{{ arxiv_id }}" class="btn btn-sm z-depth-0">PDF</a>
+        {% unless pdf_path contains '://' %}
+          <a href="{{ pdf_path | prepend: '/assets/pdf/' | relative_url | uri_escape }}" class="btn btn-sm z-depth-0">PDF</a>
+        {% endunless %}
       {% endif %}
       {% if entry.code != blank %}<a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>{% endif %}
       {% if entry.website != blank %}<a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>{% endif %}
