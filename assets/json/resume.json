@@ -45,7 +45,7 @@
     },
     {
       "name": "NYU Stern School of Business",
-      "position": "Instructor of Record, Operations Management",
+      "position": "Instructor, Operations Management",
       "url": "https://www.stern.nyu.edu/",
       "startDate": "2019-01-01",
       "endDate": "2019-12-31",
@@ -441,8 +441,8 @@
   ],
   "teaching": [
     {
-      "date": "Summer 2019",
-      "description": "NYU Stern — Instructor of record, OPMG-UB 1: Operations Management."
+      "date": "2024",
+      "description": "UC Berkeley, Department of Statistics — Summer Sessions lectureship offer (appointment not taken up); prepared STAT 134 course notes."
     },
     {
       "date": "Spring 2024",
@@ -453,12 +453,12 @@
       "description": "Stanford Mathematics Tournament outreach — Mathematics competition coach and mentor."
     },
     {
-      "date": "2015–2016",
-      "description": "NYU Courant — Recitation leader, Mathematics for Economics (2016); instructor, Analysis II (2016); teaching assistant, Analysis III (2015)."
+      "date": "Summer 2019",
+      "description": "NYU Stern — Instructor, OPMG-UB 1: Operations Management."
     },
     {
-      "date": "2024",
-      "description": "UC Berkeley, Department of Statistics — Summer Sessions lectureship offer (appointment not taken up); prepared STAT 134 course notes."
+      "date": "2015–2016",
+      "description": "NYU Courant — Recitation leader, Mathematics for Economics (2016); instructor, Analysis II (2016); teaching assistant, Analysis III (2015)."
     }
   ]
 }

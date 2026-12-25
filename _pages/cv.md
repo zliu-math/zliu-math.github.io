@@ -161,11 +161,11 @@ nav_order: 5
 <section class="academic-cv-section" aria-labelledby="cv-teaching-and-mentorship">
   <h2 id="cv-teaching-and-mentorship">Teaching and Mentorship</h2>
   <ul class="cv-dashes">
-    <li><strong>Summer 2019</strong> — NYU Stern — Instructor of record, OPMG-UB 1: Operations Management.</li>
+    <li><strong>2024</strong> — UC Berkeley, Department of Statistics — Summer Sessions lectureship offer (appointment not taken up); prepared STAT 134 course notes.</li>
     <li><strong>Spring 2024</strong> — Tsinghua University, Talented Youth Program — Lead tutor in number theory and advanced mathematics mentor.</li>
     <li><strong>Summer 2023</strong> — Stanford Mathematics Tournament outreach — Mathematics competition coach and mentor.</li>
+    <li><strong>Summer 2019</strong> — NYU Stern — Instructor, OPMG-UB 1: Operations Management.</li>
     <li><strong>2015–2016</strong> — NYU Courant — Recitation leader, Mathematics for Economics (2016); instructor, Analysis II (2016); teaching assistant, Analysis III (2015).</li>
-    <li><strong>2024</strong> — UC Berkeley, Department of Statistics — Summer Sessions lectureship offer (appointment not taken up); prepared STAT 134 course notes.</li>
   </ul>
 </section>
 
